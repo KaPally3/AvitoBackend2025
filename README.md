@@ -2,7 +2,7 @@
 
 ## Стек
 
-- **Язык:** Python 3.11
+- **Язык:** Python 3.12
 - **Фреймворк:** FastAPI
 - **БД:** PostgreSQL 15 (через Docker)
 - **ORM:** SQLAlchemy 2.x
